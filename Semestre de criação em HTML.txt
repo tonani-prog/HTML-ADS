@@ -1,0 +1,42 @@
+Este documento esta para aprendizado e criações de serviço HTML mediante alterações informativas em aprimoramento de criações e implementações 
+Utilizado para trabalho e funcionamento, codigo abaixo é feito para testes com finalidade de atualizar processo e criação
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8" />
+		<h1> Tamnaho do texto H1 </h1>
+		<br>
+		<h2> Tamnaho do texto H2 </h2>
+		<br>
+		<h3> Tamnaho do texto H3 </h3>
+		<br>
+	<style>
+	    body{max-width:900px;margin:24px auto;padding:16px;background:#d35d5d;color:#111}
+	</style>
+<!-- 
+Aprendendo section para utilizar em arquivos futuros em composição de HRML
+
+<section id="quiz">
+    <h2>Quiz (3 perguntas)</h2>
+    <p>Responda e veja sua pontuação no final.</p>
+</section>
+
+:root  define a fonte padrão para a página inteira.
+body  estiliza o corpo da página: largura máxima, centralizado, cor de fundo clarinha.
+section  cada bloco de projeto ganha fundo branco, cantos arredondados, sombra suave.
+button  botões azuis, arredondados, com texto branco.
+
+.row coloca elementos lado a lado (ex: idade e seletor de tom).
+
+.result { background:#eef2ff; padding:8px; border-radius:6px } caixinha de resultado.
+
+.hidden serve para esconder algo até o JS mandar mostrar.
+
+  -->
+</head>
+<body>
+		asfasfeasfsefesfsefse
+		<p> Paragrafo </p><p> Ola </p>
+</body>
+</html>
